@@ -24,6 +24,8 @@ I do ask that you please see the **[FAQ](FAQ.md)** before leaving a nasty voice 
 
 ## Episodes
 
+[![Subscribe via RSS](https://img.shields.io/badge/Subscribe-RSS-orange?logo=rss)](https://raw.githubusercontent.com/monapdx/The-Misogyny-Podcast/main/feed.xml)
+
 <!-- EPISODES_TABLE_START -->
 
 | Episode No. | Title                                                                         |

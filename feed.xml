@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>The Misogyny Podcast</title>
+    <link>https://github.com/monapdx/The-Misogyny-Podcast</link>
+    <description>Episode transcripts from The Misogyny Podcast, a fictional satire for mature audiences.</description>
+    <language>en</language>
+    <atom:link href="https://raw.githubusercontent.com/monapdx/The-Misogyny-Podcast/main/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Episode 11: DR. ALTERS GUEST INTERVIEW</title>
+      <link>https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-11.md</link>
+      <guid isPermaLink="true">https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-11.md</guid>
+    </item>
+    <item>
+      <title>Episode 10: WHY OUR COUNTRY NEEDS A MANDATORY SURROGACY DRAFT</title>
+      <link>https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-10.md</link>
+      <guid isPermaLink="true">https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-10.md</guid>
+    </item>
+    <item>
+      <title>Episode 9: WOMEN IN THE MILITARY</title>
+      <link>https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-9.md</link>
+      <guid isPermaLink="true">https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-9.md</guid>
+    </item>
+    <item>
+      <title>Episode 8: EVERYTHING YOU THINK YOU KNOW ABOUT SEX IS WRONG</title>
+      <link>https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-8.md</link>
+      <guid isPermaLink="true">https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-8.md</guid>
+    </item>
+    <item>
+      <title>Episode 7: A REAL-LIFE STORY OF FEMININE RESTORATION</title>
+      <link>https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-7.md</link>
+      <guid isPermaLink="true">https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-7.md</guid>
+    </item>
+    <item>
+      <title>Episode 6: A CASE AGAINST THE CLITORIS</title>
+      <link>https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-6.md</link>
+      <guid isPermaLink="true">https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-6.md</guid>
+    </item>
+    <item>
+      <title>Episode 5: RAPE IS A LIBERAL LIE</title>
+      <link>https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-5.md</link>
+      <guid isPermaLink="true">https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-5.md</guid>
+    </item>
+    <item>
+      <title>Episode 4: HOMOSEXUALITY IS A MENTAL ILLNESS</title>
+      <link>https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-4.md</link>
+      <guid isPermaLink="true">https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-4.md</guid>
+    </item>
+    <item>
+      <title>Episode 3: GARY’S DILEMMA</title>
+      <link>https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-3.md</link>
+      <guid isPermaLink="true">https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-3.md</guid>
+    </item>
+    <item>
+      <title>Episode 2: SANCTITY OF MARRIAGE &amp; MOTHERHOOD</title>
+      <link>https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-2.md</link>
+      <guid isPermaLink="true">https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-2.md</guid>
+    </item>
+    <item>
+      <title>Episode 1: MEN AND WOMEN ARE NOT THE SAME</title>
+      <link>https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-1.md</link>
+      <guid isPermaLink="true">https://github.com/monapdx/The-Misogyny-Podcast/blob/main/episodes/episode-1.md</guid>
+    </item>
+  </channel>
+</rss>
